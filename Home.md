@@ -96,11 +96,17 @@ public boolean isLongHaulDestination(DestinationRegion region) { return region =
 ### Identify the test units
 
 The test units identified for this problem correspond to the methods that encapsulate the business logic and data validation requirements specified in the problem statement:
+
+**FareService.java (Business Logic):**
 * `checkPajarilloFare(int age, int flightsPerYear)`
 * `checkGorrionFare(int age, int flightsPerYear, boolean isStudent, CabinClass preferredClass)`
 * `checkYoungTravelerFares(int age, int flightsPerYear, boolean isStudent, boolean livesWithParents, CabinClass preferredClass)`
 * `checkDiscoverEuropeFares(int age, double income, int flightsPerYear, CabinClass preferredClass, DestinationRegion preferredRegion, boolean travelsWithChildren)`
 * `checkDiscoverWorldFares(int age, double income, int flightsPerYear, CabinClass preferredClass, DestinationRegion preferredRegion, boolean travelsWithChildren)`
+
+**App.java (Main Application - Input/Output Handling):**
+* `main(String[] args)` - Main method that orchestrates input reading and fare determination
+* `readCustomerData()` - Private method that reads and validates customer input from console
 
 ### 3) Identify the variables that must be considered to test the relevant methods included in the test units.
 
